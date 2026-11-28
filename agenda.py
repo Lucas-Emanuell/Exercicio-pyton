@@ -1,11 +1,7 @@
 #!/usr/bin/env python3
-"""Agenda de contatos simples, com menu no terminal e dados salvos em JSON."""
-
 import json
 from pathlib import Path
-
 ARQUIVO = Path(__file__).with_name("contatos.json")
-
 
 def carregar():
     if ARQUIVO.exists():
